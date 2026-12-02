@@ -1,0 +1,8 @@
+# Copy to terraform.tfvars (git-ignored) and edit.
+alert_email = "you@example.com"
+region      = "us-east-1"
+
+# nat       = one NAT gateway, about $0.045/hr, NOT free-tier (default)
+# endpoints = three SSM interface endpoints, about $0.03/hr, NOT free-tier
+# none      = cheapest, but Session Manager will not work
+egress_mode = "nat"
